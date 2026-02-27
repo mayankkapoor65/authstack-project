@@ -1,0 +1,29 @@
+#  Firebase (NEVER commit)
+backend/serviceAccountKey.json
+
+# Env files 
+.env
+frontend/.env
+backend/.env
+.frontend/.env.example
+.backend/.env.example
+
+#  Python 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+backend/db.sqlite3
+backend/staticfiles/
+
+#  Node 
+node_modules/
+frontend/dist/
+
+#  OS 
+Thumbs.db
