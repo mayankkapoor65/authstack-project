@@ -19,7 +19,7 @@ USERS = [
         'email':    'admin@yourcompany.com',
         'password': 'Admin@123!',
         'role':     'admin',
-        'name':     'Alex Chen',
+        'name':     'Babar singh',
     },
     {
         'email':    'manager@yourcompany.com',
@@ -31,7 +31,7 @@ USERS = [
         'email':    'viewer@yourcompany.com',
         'password': 'Viewer@123!',
         'role':     'viewer',
-        'name':     'James Liu',
+        'name':     'Rajesh shah',
     },
 ]
 
